@@ -23,9 +23,9 @@ class AppActivator {
     this.isActive = true;
     this.startTime = new Date();
     
-    console.log('\n🔥 =====================================')
+    console.log('\n🔥 =====================================');
     console.log('🚀 GitHub- App ACTIVATED!');
-    console.log('=====================================')
+    console.log('=====================================');
     console.log(`⏰ Start Time: ${this.startTime.toISOString()}`);
     console.log(`📦 Version: ${this.config.version}`);
     console.log(`🔧 Environment: ${this.config.environment}`);
